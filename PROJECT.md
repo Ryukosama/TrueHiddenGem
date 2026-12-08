@@ -49,25 +49,25 @@
 
 证据依据：
 
-- 当前游戏版本源码：`02-游戏反编译资料\版本-0.114.0\反编译源码\`
+- 当前游戏版本源码：本地 0.114.0 反编译快照（不随本仓库发布）
 - `MegaCrit.Sts2.Core.Models.Cards\HiddenGem.cs`
 - `MegaCrit.Sts2.Core.Models\CardModel.cs`
 - `MegaCrit.Sts2.Core.Nodes.Combat\NMouseCardPlay.cs`
 - `MegaCrit.Sts2.Core.Nodes.Combat\NTargetManager.cs`
 - `MegaCrit.Sts2.Core.Localization\LocManager.cs`（mod 本地化覆盖合并）
-- 0.114.0 本地化提取：`11-缓存文件存放区(定期清理\pck-extract-0114\`（临时证据，可重建）
-- RandomForeseer 0.18.0 反编译：`11-缓存文件存放区(定期清理\RandomForeseer-0.18-src\`（临时证据，可重建）
+- 0.114.0 本地化提取：本地证据，可重建（不随本仓库发布）
+- RandomForeseer 0.18.0 反编译：本地证据，可重建（不随本仓库发布）
 
 ## 验证记录
 
 编译：
 
-- `build-native-mod.ps1` 通过，0 警告 0 错误。
+- `dotnet build` 通过，0 警告 0 错误。
 - 产物：`bin\Release\net9.0\TrueHiddenGem.dll`。
 
 PCK：
 
-- `PckPack` 生成 2 个条目；`PckVerify` 全部通过。
+- PCK 生成并校验通过（2 个本地化条目）。
 - 游戏日志出现 `Found loc table from mod: zhs cards.json. Merging with base loc table` 和 `eng cards.json`。
 - 卡面文案改为“目标的一张没有重放的随机牌获得3层重放。/ 目标的一张随机牌获得3层重放。”后，重新打包 PCK 并二次实机确认基础/升级卡面。
 
@@ -94,7 +94,6 @@ RandomForeseer 兼容（0.18.0 + RitsuLib 0.6.17）：
 ## 已知问题
 
 - 手柄/控制器在多人模式下只能选队友；鼠标/触屏可选自己或队友。
-- 工作区 `build-native-mod.ps1` 的新鲜度检查会把 `Build\*.pck` 误当成源码文件，先打 PCK 再部署会误报 DLL 过期；构建顺序见 `README.md`。
 - 本模组通过 Harmony 修改原版 `HiddenGem` 类型；其它模组若替换该卡或修改同一批方法，可能冲突。
 - RandomForeseer 兼容绑定其 0.18.0 内部镜像方法；RandomForeseer 更新后若方法改名/改签名，适配会记录警告并可能回退旧预测，需要重新对拍。
 
@@ -120,8 +119,8 @@ RandomForeseer 兼容（0.18.0 + RitsuLib 0.6.17）：
 
 - 编译：`dotnet build TrueHiddenGem.csproj -c Release -p:Sts2Dir="<游戏目录>"`
 - PCK：Godot 4.5.1 Mono 打开本目录，导出 "Windows Desktop" 到 `Build\TrueHiddenGem.pck`
-- 反编译证据：工作区 `02-游戏反编译资料\版本-0.114.0\反编译源码`（不随本仓库发布）
-- 兼容依据：RandomForeseer 0.18.0 反编译缓存（不随本仓库发布）
+- 反编译证据：本地 0.114.0 反编译快照（不随本仓库发布）
+- 兼容依据：本地 RandomForeseer 0.18.0 反编译缓存（不随本仓库发布）
 
 ## Git
 

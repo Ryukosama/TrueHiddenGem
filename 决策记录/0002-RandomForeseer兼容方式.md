@@ -36,5 +36,5 @@ RandomForeseer 0.18.0 在 `CardSelectionCardMirrors.HiddenGemOnPlay` 中为原�
 
 ## 证据
 
-- RandomForeseer 0.18.0 反编译：`11-缓存文件存放区(定期清理\RandomForeseer-0.18-src\`
+- RandomForeseer 0.18.0 反编译：本地证据，可重建（不随本仓库发布）
 - 兼容验证记录：`测试记录\2026-12-08-RandomForeseer适配.md`
