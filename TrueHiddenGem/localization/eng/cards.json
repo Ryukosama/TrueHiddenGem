@@ -1,0 +1,3 @@
+{
+  "HIDDEN_GEM.description": "A random card of the target{IfUpgraded:show:| without [gold]Replay[/gold]} gains [gold]Replay[/gold] {Replay:diff()}."
+}

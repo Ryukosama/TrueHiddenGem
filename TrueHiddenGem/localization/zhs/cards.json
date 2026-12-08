@@ -1,0 +1,3 @@
+{
+  "HIDDEN_GEM.description": "目标的一张{IfUpgraded:show:|没有[gold]重放[/gold]的}随机牌获得{Replay:diff()}层[gold]重放[/gold]。"
+}
