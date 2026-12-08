@@ -128,3 +128,11 @@ RandomForeseer 兼容（0.18.0 + RitsuLib 0.6.17）：
 - 分支：`main`；发布标签：`v1.0.0`
 - 作者身份：`Ryukosama <Ryukosama@users.noreply.github.com>`
 - 构建产物（DLL/PCK）通过 GitHub Release 发布，不进入源码提交。
+
+## 发布
+
+- GitHub Release：`https://github.com/Ryukosama/TrueHiddenGem/releases/tag/v1.0.0`
+- Steam 创意工坊：`3852736868` — `https://steamcommunity.com/sharedfiles/filedetails/?id=3852736868`
+- 创意工坊状态：公开设置，等待 Steam 审核（2026-12-08 上传）。
+- 创意工坊语言：Simplified Chinese；标签：Cards。
+- 更新时使用本地工作区 `Build\workshop\TrueHiddenGem\mod_id.txt`，或传 `-i 3852736868`。
